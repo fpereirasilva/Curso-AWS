@@ -1,0 +1,2456 @@
+﻿======================================================================
+SIMULADO AWS CERTIFIED CLOUD PRACTITIONER (CLF-C02)
+300 QUESTOES COM RESPOSTA COMENTADA
+======================================================================
+
+
+Distribuição conforme o blueprint oficial CLF-C02:
+
+
+| Domínio | Peso | Questões |
+|======================================================================|======================================================================|======================================================================|
+| 1. Conceitos de Nuvem | 24% | 1 – 72 |
+| 2. Segurança e Conformidade | 30% | 73 – 162 |
+| 3. Tecnologia e Serviços de Nuvem | 34% | 163 – 264 |
+| 4. Cobrança, Preços e Suporte | 12% | 265 – 300 |
+
+
+Prova real: 65 questões (50 pontuadas), 90 minutos, nota de corte 700/1000.
+Questões originais escritas no estilo do exame — não são questões vazadas.
+
+
+======================================================================
+
+
+Domínio 1 — Conceitos de Nuvem (Q1–72)
+
+
+1. Qual benefício da computação em nuvem permite trocar despesas de capital (CapEx) por despesas operacionais (OpEx)?
+A) Elasticidade
+B) Pagamento por uso
+C) Alta disponibilidade
+D) Tolerância a falhas
+Resposta: B — Pagar somente pelos recursos consumidos elimina o investimento antecipado em hardware.
+
+
+2. Quantos pilares compõem o AWS Well-Architected Framework?
+A) 4
+B) 5
+C) 6
+D) 7
+Resposta: C — Excelência Operacional, Segurança, Confiabilidade, Eficiência de Performance, Otimização de Custos e Sustentabilidade.
+
+
+3. Qual pilar do Well-Architected Framework trata da redução do impacto ambiental das cargas de trabalho?
+A) Otimização de Custos
+B) Eficiência de Performance
+C) Sustentabilidade
+D) Confiabilidade
+Resposta: C — O pilar de Sustentabilidade foi adicionado em 2021 e foca em minimizar consumo de energia e recursos.
+
+
+4. Uma empresa quer aumentar automaticamente o número de instâncias EC2 em picos de acesso. Esse conceito é chamado de:
+A) Escalabilidade vertical
+B) Elasticidade
+C) Durabilidade
+D) Redundância
+Resposta: B — Elasticidade é a capacidade de provisionar e liberar recursos automaticamente conforme a demanda.
+
+
+5. Qual das opções descreve escalabilidade vertical?
+A) Adicionar mais instâncias ao Auto Scaling Group
+B) Aumentar o tipo/tamanho da instância para mais CPU e memória
+C) Distribuir tráfego com um Load Balancer
+D) Replicar dados entre regiões
+Resposta: B — Escalar verticalmente ("scale up") significa aumentar a capacidade do recurso existente.
+
+
+6. No modelo de nuvem híbrida, o que ocorre?
+A) Todos os recursos ficam na AWS
+B) Todos os recursos ficam on-premises
+C) Recursos on-premises são integrados a recursos de nuvem pública
+D) Recursos são distribuídos entre dois provedores de nuvem pública
+Resposta: C — Nuvem híbrida conecta o data center próprio à nuvem pública, normalmente via VPN ou Direct Connect.
+
+
+7. Qual serviço AWS permite estender a infraestrutura AWS para o data center do cliente?
+A) AWS Outposts
+B) Amazon EC2
+C) AWS Lambda
+D) Amazon Lightsail
+Resposta: A — O Outposts entrega racks gerenciados pela AWS instalados no local do cliente.
+
+
+8. Qual é o modelo de implantação em que a aplicação é totalmente construída e executada na nuvem?
+A) Híbrido
+B) On-premises / nuvem privada
+C) Cloud-native
+D) Colocation
+Resposta: C — Aplicações cloud-native são projetadas e executadas inteiramente na nuvem.
+
+
+9. Qual das alternativas é um dos seis benefícios da computação em nuvem citados pela AWS?
+A) Eliminar totalmente os custos de TI
+B) Deixar de adivinhar a capacidade necessária
+C) Garantir 100% de disponibilidade
+D) Remover a necessidade de segurança
+Resposta: B — "Stop guessing capacity" é um dos seis benefícios oficiais.
+
+
+10. O que significa "Go global in minutes" no contexto AWS?
+A) Migrar aplicações em minutos
+B) Implantar aplicações em múltiplas regiões rapidamente para atender usuários globais
+C) Contratar suporte global
+D) Traduzir a aplicação automaticamente
+Resposta: B — A infraestrutura global permite provisionar recursos em outras regiões em minutos.
+
+
+11. Qual perspectiva do AWS Cloud Adoption Framework (CAF) trata de habilidades, cultura e treinamento das equipes?
+A) Business
+B) People
+C) Governance
+D) Platform
+Resposta: B — A perspectiva People cuida de cultura organizacional, capacitação e mudança.
+
+
+12. Quais são as seis perspectivas do AWS CAF?
+A) Business, People, Governance, Platform, Security, Operations
+B) Compute, Storage, Network, Security, Cost, People
+C) Plan, Build, Test, Deploy, Operate, Monitor
+D) Strategy, Design, Transition, Operation, Improvement, Governance
+Resposta: A — São exatamente essas seis perspectivas.
+
+
+13. Uma empresa move uma aplicação para EC2 sem alterar seu código. Qual estratégia dos 7 R's foi utilizada?
+A) Refactor
+B) Replatform
+C) Rehost
+D) Repurchase
+Resposta: C — Rehost é o "lift and shift", sem mudanças na aplicação.
+
+
+14. Migrar um banco de dados MySQL on-premises para o Amazon RDS for MySQL, sem reescrever a aplicação, é um exemplo de:
+A) Rehost
+B) Replatform
+C) Retire
+D) Retain
+Resposta: B — Replatform ("lift, tinker and shift") troca a plataforma por um serviço gerenciado.
+
+
+15. Substituir um CRM próprio por uma solução SaaS é qual estratégia de migração?
+A) Repurchase
+B) Refactor
+C) Relocate
+D) Retire
+Resposta: A — Repurchase é trocar por um produto comercial/SaaS.
+
+
+16. Desativar sistemas que não são mais necessários durante a migração corresponde a:
+A) Retain
+B) Retire
+C) Relocate
+D) Rehost
+Resposta: B — Retire é descomissionar o que não tem mais valor.
+
+
+17. Uma aplicação será mantida no data center por exigência regulatória. Qual estratégia se aplica?
+A) Retire
+B) Retain
+C) Rehost
+D) Refactor
+Resposta: B — Retain significa manter a aplicação onde está, por ora.
+
+
+18. Qual conceito descreve a capacidade de um sistema continuar operando mesmo com falha de um componente?
+A) Elasticidade
+B) Tolerância a falhas
+C) Agilidade
+D) Escalabilidade
+Resposta: B — Tolerância a falhas é a resiliência a falhas de componentes individuais.
+
+
+19. Qual é a principal vantagem de usar múltiplas Zonas de Disponibilidade?
+A) Reduzir custo de transferência de dados
+B) Aumentar a alta disponibilidade da aplicação
+C) Diminuir a latência para usuários globais
+D) Melhorar a criptografia dos dados
+Resposta: B — AZs são isoladas fisicamente, o que protege contra falhas localizadas.
+
+
+20. O que é uma Região AWS?
+A) Um data center individual
+B) Uma localização geográfica com múltiplas Zonas de Disponibilidade
+C) Um ponto de presença de CDN
+D) Um rack de servidores
+Resposta: B — Cada Região contém várias AZs isoladas e independentes.
+
+
+21. Qual componente da infraestrutura global AWS é usado pelo Amazon CloudFront para cachear conteúdo próximo ao usuário?
+A) Zonas de Disponibilidade
+B) Regiões
+C) Edge Locations
+D) Local Zones
+Resposta: C — Edge Locations são os pontos de presença da CDN.
+
+
+22. Uma empresa em São Paulo precisa de latência de milissegundos de um dígito para uma aplicação de jogos. Qual recurso ajuda?
+A) AWS Local Zones
+B) AWS Snowball
+C) Amazon S3 Glacier
+D) AWS Budgets
+Resposta: A — Local Zones aproximam compute e storage de grandes centros urbanos.
+
+
+23. Qual fator NÃO deve ser considerado ao escolher uma Região AWS?
+A) Latência para os usuários
+B) Conformidade e soberania de dados
+C) Preço dos serviços
+D) A cor do console AWS
+Resposta: D — Os critérios reais são latência, conformidade, disponibilidade de serviços e custo.
+
+
+24. O que caracteriza o modelo de serviço IaaS?
+A) O provedor gerencia a aplicação inteira
+B) O cliente gerencia SO, middleware e aplicação sobre infraestrutura virtualizada
+C) O cliente apenas consome um software pela web
+D) O provedor gerencia o runtime e o cliente só publica código
+Resposta: B — Em IaaS (ex.: EC2) o cliente controla o sistema operacional para cima.
+
+
+25. Amazon RDS é melhor classificado como:
+A) IaaS
+B) PaaS
+C) SaaS
+D) FaaS
+Resposta: B — É uma plataforma gerenciada de banco de dados; o cliente não administra o SO.
+
+
+26. Qual serviço é um exemplo de SaaS na AWS?
+A) Amazon EC2
+B) Amazon WorkMail
+C) Amazon VPC
+D) Amazon EBS
+Resposta: B — WorkMail é software entregue como serviço pronto para uso.
+
+
+27. AWS Lambda representa qual modelo?
+A) Serverless / FaaS
+B) IaaS
+C) Colocation
+D) Bare metal
+Resposta: A — Function as a Service, sem gerenciamento de servidores.
+
+
+28. O que significa "serverless" na AWS?
+A) Não existem servidores envolvidos
+B) O cliente não provisiona nem gerencia servidores; a AWS cuida disso
+C) Os servidores ficam no data center do cliente
+D) Os servidores são gratuitos
+Resposta: B — Existem servidores, mas a gestão é abstraída pela AWS.
+
+
+29. Qual pilar do Well-Architected Framework recomenda "realizar operações como código"?
+A) Excelência Operacional
+B) Segurança
+C) Confiabilidade
+D) Otimização de Custos
+Resposta: A — Automatizar operações via código é princípio central desse pilar.
+
+
+30. Qual princípio de design do Well-Architected sugere testar procedimentos de recuperação?
+A) Otimização de Custos
+B) Confiabilidade
+C) Sustentabilidade
+D) Eficiência de Performance
+Resposta: B — Testar recuperação é essencial para confiabilidade.
+
+
+31. "Pare de gastar dinheiro operando e mantendo data centers" é um benefício relacionado a:
+A) Foco no negócio em vez de infraestrutura
+B) Aumento de segurança
+C) Melhora de latência
+D) Compliance automático
+Resposta: A — A empresa passa a investir em diferenciação, não em racks.
+
+
+32. O que é o conceito de "economias de escala massivas" na AWS?
+A) Descontos por volume negociados individualmente
+B) Custos unitários menores por causa do uso agregado de milhares de clientes
+C) Preços fixos por região
+D) Isenção fiscal
+Resposta: B — A escala agregada da AWS reduz o preço repassado aos clientes.
+
+
+33. Qual das opções melhor descreve agilidade na nuvem?
+A) Contratar mais pessoas rapidamente
+B) Provisionar recursos em minutos, acelerando experimentação e inovação
+C) Reduzir o número de regiões usadas
+D) Diminuir o uptime da aplicação
+Resposta: B — Reduzir o tempo de provisionamento de semanas para minutos.
+
+
+34. Qual atividade é responsabilidade da AWS no modelo de infraestrutura global?
+A) Configurar security groups
+B) Manter a segurança física dos data centers
+C) Criptografar dados do cliente no S3
+D) Aplicar patches no SO da instância EC2
+Resposta: B — Segurança física é sempre da AWS.
+
+
+35. Uma startup quer testar uma ideia sem investir em hardware. Qual característica da nuvem viabiliza isso?
+A) Alta durabilidade
+B) Baixo custo de experimentação com pagamento por uso
+C) Criptografia em repouso
+D) Multi-região
+Resposta: B — O modelo pay-as-you-go elimina barreira de entrada.
+
+
+36. O que é "rightsizing" na otimização de custos?
+A) Comprar mais instâncias que o necessário
+B) Ajustar o tipo e tamanho dos recursos ao consumo real
+C) Migrar tudo para serverless
+D) Reservar capacidade por 3 anos
+Resposta: B — Adequar o recurso à carga real evita desperdício.
+
+
+37. Qual das alternativas descreve o conceito de "loose coupling" (baixo acoplamento)?
+A) Componentes fortemente dependentes entre si
+B) Componentes independentes que se comunicam via filas ou APIs
+C) Instâncias na mesma AZ
+D) Uso de um único banco monolítico
+Resposta: B — Baixo acoplamento reduz o efeito em cascata das falhas.
+
+
+38. Qual serviço ajuda a implementar baixo acoplamento entre microsserviços?
+A) Amazon SQS
+B) Amazon EBS
+C) AWS IAM
+D) Amazon Route 53
+Resposta: A — Filas SQS desacoplam produtores e consumidores.
+
+
+39. O conceito de "design for failure" recomenda:
+A) Assumir que componentes vão falhar e projetar para isso
+B) Evitar redundância para reduzir custos
+C) Usar apenas uma AZ
+D) Desativar monitoramento
+Resposta: A — Presumir falhas e planejar recuperação automática.
+
+
+40. Qual característica da nuvem permite pagar apenas pelo tempo em que a instância está ligada?
+A) Elasticidade
+B) Consumo sob demanda
+C) Durabilidade
+D) Multi-tenancy
+Resposta: B — On-demand cobra por segundo/hora de uso.
+
+
+41. Qual é a diferença entre alta disponibilidade e tolerância a falhas?
+A) São sinônimos
+B) HA minimiza indisponibilidade; tolerância a falhas opera sem interrupção mesmo com falha
+C) HA é só para bancos de dados
+D) Tolerância a falhas é mais barata
+Resposta: B — HA busca minimizar downtime; fault tolerance elimina o impacto da falha.
+
+
+42. Qual serviço AWS ajuda a avaliar a maturidade de adoção de nuvem de uma organização?
+A) AWS CAF
+B) AWS Config
+C) AWS CloudTrail
+D) AWS Artifact
+Resposta: A — O Cloud Adoption Framework orienta a jornada de adoção.
+
+
+43. Uma empresa quer reduzir dependência de licenças proprietárias após migrar. Isso se relaciona a qual benefício econômico?
+A) Redução de custos de licenciamento com serviços gerenciados e open source
+B) Aumento de CapEx
+C) Redução de elasticidade
+D) Melhora de latência
+Resposta: A — Substituir licenças por serviços gerenciados reduz o TCO.
+
+
+44. O que é TCO (Total Cost of Ownership)?
+A) Apenas o custo mensal da AWS
+B) O custo total de propriedade, incluindo hardware, energia, pessoal e manutenção
+C) O custo de suporte Enterprise
+D) O custo de transferência de dados
+Resposta: B — TCO considera custos diretos e indiretos.
+
+
+45. Qual pilar do Well-Architected recomenda usar arquiteturas serverless para melhorar eficiência?
+A) Eficiência de Performance
+B) Segurança
+C) Excelência Operacional
+D) Confiabilidade
+Resposta: A — Um dos princípios é "go serverless" para eliminar sobrecarga operacional.
+
+
+46. Qual é o objetivo principal da automação na nuvem?
+A) Aumentar o trabalho manual
+B) Reduzir erros humanos e aumentar a consistência e velocidade
+C) Elevar o CapEx
+D) Reduzir a segurança
+Resposta: B — Automação traz repetibilidade e menos erro operacional.
+
+
+47. O que representa RPO (Recovery Point Objective)?
+A) Tempo máximo aceitável para restaurar o serviço
+B) Volume máximo aceitável de perda de dados, medido em tempo
+C) O custo da recuperação
+D) O número de AZs usadas
+Resposta: B — RPO define quanto dado se pode perder.
+
+
+48. O que representa RTO (Recovery Time Objective)?
+A) Tempo máximo aceitável de indisponibilidade até a recuperação
+B) Perda de dados aceitável
+C) Tempo de backup
+D) Tempo de resposta da API
+Resposta: A — RTO é o tempo alvo para restaurar o serviço.
+
+
+49. Qual estratégia de DR tem o menor RTO e o maior custo?
+A) Backup and Restore
+B) Pilot Light
+C) Warm Standby
+D) Multi-Site Active/Active
+Resposta: D — Ambiente completo em produção nas duas pontas, recuperação quase imediata.
+
+
+50. Qual estratégia de DR mantém uma cópia mínima do ambiente sempre ligada, pronta para escalar?
+A) Backup and Restore
+B) Pilot Light
+C) Multi-Site
+D) Cold Standby
+Resposta: B — Pilot Light mantém apenas os componentes críticos ativos.
+
+
+51. Qual estratégia de DR é a mais econômica, porém com maior RTO?
+A) Multi-Site
+B) Warm Standby
+C) Backup and Restore
+D) Pilot Light
+Resposta: C — Restaurar de backups é mais lento, mas mais barato.
+
+
+52. Qual característica torna a nuvem adequada para cargas de trabalho imprevisíveis?
+A) Contratos de longo prazo
+B) Elasticidade e provisionamento automático
+C) Hardware dedicado fixo
+D) Licenciamento perpétuo
+Resposta: B — A capacidade acompanha a demanda em tempo real.
+
+
+53. O que é multi-tenancy na nuvem pública?
+A) Vários clientes compartilhando infraestrutura física com isolamento lógico
+B) Um cliente por data center
+C) Múltiplas contas de um mesmo cliente
+D) Uso de múltiplos provedores
+Resposta: A — Recursos compartilhados com isolamento garantido pelo hipervisor.
+
+
+54. Uma empresa quer evitar aprisionamento tecnológico usando containers portáveis. Isso se relaciona a:
+A) Portabilidade e redução de vendor lock-in
+B) Aumento de latência
+C) Redução de segurança
+D) Elasticidade vertical
+Resposta: A — Containers facilitam mover cargas entre ambientes.
+
+
+55. Qual princípio do pilar de Otimização de Custos envolve atribuir custos a áreas de negócio?
+A) Expenditure awareness (consciência de gastos)
+B) Design for failure
+C) Encryption at rest
+D) Immutable infrastructure
+Resposta: A — Usar tags e relatórios para atribuir custo a cada área.
+
+
+56. Qual serviço fornece recomendações automatizadas alinhadas às boas práticas do Well-Architected?
+A) AWS Trusted Advisor
+B) AWS Artifact
+C) Amazon Inspector
+D) AWS Batch
+Resposta: A — Trusted Advisor verifica custo, performance, segurança, tolerância a falhas, limites e sustentabilidade operacional.
+
+
+57. Qual ferramenta permite revisar formalmente uma carga de trabalho contra os pilares do framework?
+A) AWS Well-Architected Tool
+B) AWS CloudFormation
+C) AWS Systems Manager
+D) AWS Organizations
+Resposta: A — A Well-Architected Tool guia a revisão e gera plano de melhoria.
+
+
+58. Qual afirmação sobre nuvem privada é correta?
+A) É infraestrutura dedicada a uma única organização, podendo ser on-premises
+B) É sempre gerenciada pela AWS
+C) É sinônimo de nuvem pública
+D) Não permite virtualização
+Resposta: A — Recursos exclusivos de uma organização.
+
+
+59. Um benefício direto de usar serviços gerenciados AWS é:
+A) Menor esforço operacional de patching e manutenção
+B) Necessidade de mais administradores de servidor
+C) Maior CapEx
+D) Perda de escalabilidade
+Resposta: A — A AWS assume tarefas operacionais rotineiras.
+
+
+60. O que significa "infraestrutura como código"?
+A) Provisionar recursos por meio de templates versionáveis
+B) Escrever código dentro da instância
+C) Usar somente o console
+D) Comprar hardware programável
+Resposta: A — Ex.: CloudFormation e CDK, com versionamento e repetibilidade.
+
+
+61. Qual serviço AWS é o mecanismo nativo de infraestrutura como código declarativa?
+A) AWS CloudFormation
+B) AWS CodeDeploy
+C) Amazon EventBridge
+D) AWS Glue
+Resposta: A — Templates JSON/YAML descrevem os recursos desejados.
+
+
+62. Qual afirmação sobre a responsabilidade de capacidade na nuvem é verdadeira?
+A) O cliente deve comprar capacidade de pico antecipadamente
+B) A capacidade pode ser ajustada dinamicamente, evitando superprovisionamento
+C) A AWS define a capacidade automaticamente sem configuração
+D) A capacidade é fixa por região
+Resposta: B — Auto Scaling permite acompanhar a demanda.
+
+
+63. O que caracteriza uma arquitetura orientada a eventos?
+A) Componentes reagem a eventos publicados, de forma assíncrona
+B) Componentes se chamam apenas por conexões síncronas diretas
+C) Não há mensageria
+D) Requer servidores dedicados
+Resposta: A — Ex.: S3 → EventBridge/Lambda.
+
+
+64. Qual das opções é uma vantagem de usar containers?
+A) Portabilidade e inicialização rápida com isolamento de dependências
+B) Necessidade de um SO completo por aplicação
+C) Impossibilidade de escalar
+D) Exige hardware bare metal
+Resposta: A — Containers empacotam a aplicação e suas dependências.
+
+
+65. Qual conceito descreve substituir servidores em vez de atualizá-los no lugar?
+A) Infraestrutura imutável
+B) Escalabilidade vertical
+C) Multi-tenancy
+D) Backup incremental
+Resposta: A — Infraestrutura imutável recria recursos a partir de imagens novas.
+
+
+66. Uma empresa quer reduzir emissões de carbono da TI migrando para AWS. Qual pilar apoia essa meta?
+A) Sustentabilidade
+B) Segurança
+C) Confiabilidade
+D) Excelência Operacional
+Resposta: A — O pilar de Sustentabilidade endereça eficiência de recursos e impacto ambiental.
+
+
+67. Qual é o principal ganho de negócio ao reduzir o time-to-market com a nuvem?
+A) Capacidade de lançar e iterar produtos mais rápido que a concorrência
+B) Redução do número de regiões
+C) Aumento do downtime
+D) Eliminação de auditorias
+Resposta: A — Velocidade de entrega é vantagem competitiva.
+
+
+68. Uma carga de trabalho batch pode tolerar interrupções. Qual conceito de nuvem é aproveitado para reduzir custo nesse caso?
+A) Uso de capacidade excedente com preço reduzido
+B) Reserva de 3 anos obrigatória
+C) Hardware dedicado
+D) Multi-região ativa
+Resposta: A — É o princípio por trás das Spot Instances.
+
+
+69. O que é "operational excellence" na prática?
+A) Executar, monitorar e melhorar continuamente processos e procedimentos
+B) Criptografar todos os dados
+C) Usar apenas uma AZ
+D) Reduzir o número de contas AWS
+Resposta: A — Foco em processos, automação e melhoria contínua.
+
+
+70. Qual métrica indica melhor a eficiência de performance de uma arquitetura?
+A) Uso eficiente dos recursos para atender aos requisitos, mantendo essa eficiência com a mudança de demanda
+B) Número de contas AWS
+C) Volume de tags aplicadas
+D) Quantidade de usuários IAM
+Resposta: A — É a definição do pilar de Eficiência de Performance.
+
+
+71. Um cliente pergunta se a nuvem elimina a necessidade de governança. A resposta correta é:
+A) Sim, a AWS governa tudo
+B) Não; a governança continua sendo responsabilidade do cliente, com apoio de ferramentas AWS
+C) Sim, se usar apenas serverless
+D) Não se aplica à nuvem
+Resposta: B — Governança é papel do cliente (Organizations, Control Tower, SCPs).
+
+
+72. Qual serviço facilita a criação de um ambiente multi-conta com governança desde o início?
+A) AWS Control Tower
+B) Amazon Athena
+C) AWS Snowcone
+D) Amazon Kinesis
+Resposta: A — Control Tower provisiona uma landing zone com guardrails.
+
+
+======================================================================
+
+
+Domínio 2 — Segurança e Conformidade (Q73–162)
+
+
+73. No Modelo de Responsabilidade Compartilhada, a AWS é responsável pela:
+A) Segurança "na" nuvem
+B) Segurança "da" nuvem
+C) Configuração de security groups
+D) Criptografia de dados do cliente
+Resposta: B — A AWS protege a infraestrutura ("of the cloud"); o cliente protege o que coloca nela.
+
+
+74. Qual item é responsabilidade do CLIENTE?
+A) Segurança física dos data centers
+B) Patching do sistema operacional convidado em uma instância EC2
+C) Manutenção do hardware de rede
+D) Descarte seguro de discos
+Resposta: B — Em EC2, o SO convidado é do cliente.
+
+
+75. Em uma solução totalmente gerenciada como Amazon S3, quem aplica patches ao sistema operacional subjacente?
+A) O cliente
+B) A AWS
+C) Um parceiro APN
+D) Ninguém
+Resposta: B — Serviços gerenciados têm a camada de SO sob responsabilidade da AWS.
+
+
+76. Qual é sempre responsabilidade do cliente, independentemente do serviço?
+A) Gerenciamento de dados, classificação e controle de acesso
+B) Virtualização
+C) Energia elétrica dos data centers
+D) Firmware dos servidores
+Resposta: A — Dados e permissões são sempre do cliente.
+
+
+77. Qual serviço AWS gerencia identidades e permissões de acesso aos recursos?
+A) AWS IAM
+B) Amazon Cognito
+C) AWS Shield
+D) AWS WAF
+Resposta: A — IAM controla autenticação e autorização para recursos AWS.
+
+
+78. Qual é a melhor prática para o usuário root da conta AWS?
+A) Usá-lo para tarefas diárias
+B) Habilitar MFA e usá-lo apenas para tarefas que o exigem
+C) Compartilhar as credenciais com a equipe
+D) Criar access keys permanentes para ele
+Resposta: B — Root deve ser protegido com MFA e usado excepcionalmente.
+
+
+79. O que é MFA?
+A) Autenticação com múltiplos fatores, além da senha
+B) Um tipo de política IAM
+C) Um serviço de firewall
+D) Um formato de log
+Resposta: A — Multi-Factor Authentication exige um segundo fator (token, app, chave física).
+
+
+80. Qual entidade IAM deve ser usada para conceder permissões a uma aplicação rodando em EC2?
+A) IAM user com access key embutida no código
+B) IAM role atribuída à instância
+C) Usuário root
+D) Chave SSH
+Resposta: B — Roles fornecem credenciais temporárias e rotacionadas automaticamente.
+
+
+81. O que é uma IAM policy?
+A) Um documento JSON que define permissões
+B) Um usuário federado
+C) Uma chave de criptografia
+D) Um grupo de segurança
+Resposta: A — Políticas descrevem ações, recursos e condições permitidas ou negadas.
+
+
+82. Qual princípio de segurança recomenda conceder apenas as permissões estritamente necessárias?
+A) Privilégio mínimo
+B) Segregação de rede
+C) Defesa em profundidade
+D) Alta disponibilidade
+Resposta: A — Least privilege reduz a superfície de ataque.
+
+
+83. Em uma política IAM, o que acontece se houver um Allow e um Deny explícito para a mesma ação?
+A) O Allow prevalece
+B) O Deny explícito sempre prevalece
+C) Ocorre erro
+D) Depende da ordem das declarações
+Resposta: B — Deny explícito sempre vence.
+
+
+84. Qual é o comportamento padrão do IAM para um novo usuário sem políticas anexadas?
+A) Acesso total
+B) Nenhuma permissão (deny implícito)
+C) Acesso somente leitura
+D) Acesso de faturamento
+Resposta: B — IAM é "deny by default".
+
+
+85. Qual serviço permite gerenciar múltiplas contas AWS de forma centralizada com faturamento consolidado?
+A) AWS Organizations
+B) AWS Config
+C) AWS IAM Identity Center
+D) AWS Systems Manager
+Resposta: A — Organizations agrupa contas em OUs com governança central.
+
+
+86. O que faz uma Service Control Policy (SCP)?
+A) Define o limite máximo de permissões disponíveis para contas em uma organização
+B) Concede permissões diretamente a usuários
+C) Criptografa dados
+D) Monitora custos
+Resposta: A — SCPs são guardrails: limitam, mas não concedem permissões.
+
+
+87. Qual serviço permite login único (SSO) corporativo em várias contas AWS?
+A) AWS IAM Identity Center
+B) Amazon Cognito
+C) AWS Directory Service
+D) AWS Secrets Manager
+Resposta: A — Antigo AWS SSO, integra provedores de identidade corporativos.
+
+
+88. Qual serviço é usado para autenticar usuários finais de aplicativos móveis e web?
+A) Amazon Cognito
+B) AWS IAM
+C) AWS Shield
+D) AWS KMS
+Resposta: A — Cognito gerencia user pools e identity pools para apps.
+
+
+89. Qual serviço registra chamadas de API na conta AWS para fins de auditoria?
+A) AWS CloudTrail
+B) Amazon CloudWatch
+C) AWS Config
+D) Amazon Inspector
+Resposta: A — CloudTrail é o log de "quem fez o quê, quando e de onde".
+
+
+90. Qual serviço avalia se os recursos estão em conformidade com regras de configuração desejadas?
+A) AWS Config
+B) AWS CloudTrail
+C) Amazon GuardDuty
+D) AWS Artifact
+Resposta: A — Config registra o histórico de configuração e avalia conformidade.
+
+
+91. Qual serviço faz detecção inteligente de ameaças analisando logs de VPC, DNS e CloudTrail?
+A) Amazon GuardDuty
+B) AWS WAF
+C) Amazon Macie
+D) AWS Firewall Manager
+Resposta: A — GuardDuty usa ML e inteligência de ameaças, sem agentes.
+
+
+92. Qual serviço identifica e classifica dados sensíveis (como PII) armazenados no Amazon S3?
+A) Amazon Macie
+B) Amazon Inspector
+C) AWS Config
+D) Amazon Detective
+Resposta: A — Macie usa machine learning para descobrir dados sensíveis no S3.
+
+
+93. Qual serviço faz varredura automatizada de vulnerabilidades em instâncias EC2, imagens ECR e funções Lambda?
+A) Amazon Inspector
+B) Amazon Macie
+C) AWS Shield
+D) AWS Artifact
+Resposta: A — Inspector avalia CVEs e exposição de rede continuamente.
+
+
+94. Qual serviço protege contra ataques DDoS de camada 3 e 4 sem custo adicional para todos os clientes?
+A) AWS Shield Standard
+B) AWS Shield Advanced
+C) AWS WAF
+D) Amazon GuardDuty
+Resposta: A — Shield Standard é habilitado automaticamente e gratuito.
+
+
+95. Qual recurso do AWS Shield Advanced NÃO está no Standard?
+A) Acesso ao AWS Shield Response Team (SRT) e proteção de custos
+B) Proteção contra SYN flood
+C) Mitigação automática de camada 4
+D) Cobertura para CloudFront
+Resposta: A — SRT, relatórios detalhados e cost protection são exclusivos do Advanced.
+
+
+96. Qual serviço filtra requisições HTTP/HTTPS maliciosas como SQL injection e XSS?
+A) AWS WAF
+B) AWS Shield
+C) Security Group
+D) Network ACL
+Resposta: A — Web Application Firewall atua na camada 7.
+
+
+97. Qual serviço centraliza a administração de regras de WAF e Shield em várias contas?
+A) AWS Firewall Manager
+B) AWS Organizations
+C) AWS Control Tower
+D) AWS Config
+Resposta: A — Firewall Manager aplica políticas de firewall em escala.
+
+
+98. Qual serviço fornece relatórios de conformidade como SOC, ISO e PCI DSS sob demanda?
+A) AWS Artifact
+B) AWS Audit Manager
+C) AWS Config
+D) AWS Trusted Advisor
+Resposta: A — Artifact é o portal de download de documentos de conformidade.
+
+
+99. Qual serviço automatiza a coleta de evidências para auditorias de conformidade?
+A) AWS Audit Manager
+B) AWS Artifact
+C) AWS CloudTrail
+D) Amazon Detective
+Resposta: A — Audit Manager mapeia recursos a frameworks de controle.
+
+
+100. Qual serviço gerencia chaves de criptografia com integração aos serviços AWS?
+A) AWS KMS
+B) AWS Secrets Manager
+C) AWS Certificate Manager
+D) AWS Systems Manager
+Resposta: A — Key Management Service cria e controla chaves (CMKs).
+
+
+101. Qual serviço oferece módulos de segurança de hardware dedicados e validados FIPS 140-2 Nível 3?
+A) AWS CloudHSM
+B) AWS KMS
+C) AWS Shield
+D) AWS Artifact
+Resposta: A — CloudHSM entrega HSM dedicado, de controle exclusivo do cliente.
+
+
+102. Qual serviço armazena e rotaciona automaticamente senhas de banco de dados e chaves de API?
+A) AWS Secrets Manager
+B) AWS KMS
+C) Parameter Store (sem rotação nativa)
+D) Amazon S3
+Resposta: A — Secrets Manager suporta rotação automática integrada.
+
+
+103. Qual serviço provisiona e renova certificados SSL/TLS gratuitamente para uso em serviços AWS?
+A) AWS Certificate Manager (ACM)
+B) AWS KMS
+C) AWS WAF
+D) Route 53
+Resposta: A — ACM emite e renova certificados públicos sem custo.
+
+
+104. O que é criptografia em repouso?
+A) Proteção dos dados armazenados em disco ou objeto
+B) Proteção dos dados em trânsito na rede
+C) Proteção da memória RAM
+D) Assinatura digital de código
+Resposta: A — Ex.: SSE-S3, EBS encryption, RDS encryption.
+
+
+105. O que garante criptografia em trânsito?
+A) TLS/SSL nas conexões de rede
+B) Snapshots criptografados
+C) Buckets privados
+D) MFA
+Resposta: A — TLS protege os dados durante a transmissão.
+
+
+106. Qual afirmação sobre Security Groups é correta?
+A) São stateful e só permitem regras de allow
+B) São stateless e suportam deny
+C) Operam na camada de sub-rede
+D) Bloqueiam por padrão todo tráfego de saída
+Resposta: A — SGs são stateful, atuam na ENI e só têm regras de permissão.
+
+
+107. Qual afirmação sobre Network ACLs é correta?
+A) São stateless, atuam na sub-rede e suportam regras de allow e deny
+B) São stateful
+C) Atuam apenas em instâncias
+D) Não têm numeração de regras
+Resposta: A — NACLs avaliam entrada e saída separadamente, por número de regra.
+
+
+108. Um administrador quer bloquear um IP específico de atacante. Qual recurso é mais adequado?
+A) Network ACL com regra de deny
+B) Security Group com regra de deny
+C) IAM policy
+D) KMS key policy
+Resposta: A — Security Groups não suportam deny explícito.
+
+
+109. Qual é a configuração padrão de acesso público de um bucket S3 novo?
+A) Público para leitura
+B) Bloqueado para acesso público
+C) Público para escrita
+D) Depende da região
+Resposta: B — S3 Block Public Access está habilitado por padrão.
+
+
+110. Qual recurso ajuda a identificar buckets S3 e recursos compartilhados externamente?
+A) IAM Access Analyzer
+B) Amazon Macie
+C) AWS Config
+D) CloudTrail Insights
+Resposta: A — Access Analyzer detecta acesso concedido fora da zona de confiança.
+
+
+111. Qual serviço ajuda a investigar e analisar a causa raiz de achados de segurança correlacionando dados?
+A) Amazon Detective
+B) Amazon Inspector
+C) AWS Artifact
+D) AWS Config
+Resposta: A — Detective monta grafos de comportamento para investigação.
+
+
+112. Qual serviço agrega e prioriza achados de segurança de vários serviços AWS em um só painel?
+A) AWS Security Hub
+B) Amazon GuardDuty
+C) AWS Trusted Advisor
+D) AWS Control Tower
+Resposta: A — Security Hub centraliza findings e verifica padrões (CIS, PCI).
+
+
+113. Onde encontrar orientações da AWS sobre testes de penetração permitidos?
+A) Na política de Customer Support para pentest, no site da AWS
+B) No AWS Artifact
+C) No AWS Marketplace
+D) No console do IAM
+Resposta: A — A AWS permite pentest em serviços elegíveis sem aprovação prévia.
+
+
+114. Qual serviço deve ser acionado ao suspeitar de uma credencial AWS comprometida?
+A) Rotacionar/desativar a credencial e contatar o AWS Support
+B) Abrir um caso no AWS Marketplace
+C) Aguardar 24 horas
+D) Criar um novo bucket S3
+Resposta: A — Revogação imediata e abertura de caso de segurança.
+
+
+115. Qual serviço permite compartilhar recursos AWS entre contas de forma controlada?
+A) AWS Resource Access Manager (RAM)
+B) AWS Organizations
+C) AWS Transit Gateway
+D) Amazon VPC Peering
+Resposta: A — RAM compartilha sub-redes, Transit Gateways, licenças, etc.
+
+
+116. O que é federação de identidade?
+A) Permitir que usuários usem um provedor de identidade externo para acessar a AWS
+B) Criar usuários IAM para cada colaborador
+C) Compartilhar a senha do root
+D) Usar chaves de acesso estáticas
+Resposta: A — Federação evita duplicar identidades na AWS.
+
+
+117. Qual protocolo é comumente usado na federação corporativa com a AWS?
+A) SAML 2.0
+B) SMTP
+C) FTP
+D) SNMP
+Resposta: A — SAML 2.0 (e OIDC) são padrões suportados.
+
+
+118. Qual serviço fornece credenciais temporárias para acesso à AWS?
+A) AWS STS (Security Token Service)
+B) AWS KMS
+C) AWS Config
+D) Amazon Cognito Sync
+Resposta: A — STS emite tokens temporários usados por roles e federação.
+
+
+119. Qual é a vantagem de credenciais temporárias sobre access keys de longo prazo?
+A) Expiram automaticamente, reduzindo risco em caso de vazamento
+B) São mais rápidas
+C) Não precisam de permissões
+D) Funcionam sem IAM
+Resposta: A — Menor janela de exposição.
+
+
+120. Qual documento define os compromissos de disponibilidade de um serviço AWS?
+A) Service Level Agreement (SLA)
+B) AWS Acceptable Use Policy
+C) AWS Artifact Report
+D) Shared Responsibility Model
+Resposta: A — O SLA descreve o compromisso e os créditos por descumprimento.
+
+
+121. Qual documento define o que é permitido fazer com os serviços AWS?
+A) AWS Acceptable Use Policy
+B) SLA
+C) AWS CAF
+D) Well-Architected Framework
+Resposta: A — A AUP proíbe usos abusivos e ilegais.
+
+
+122. Qual recurso do IAM permite agrupar usuários para aplicar permissões em conjunto?
+A) IAM Group
+B) IAM Role
+C) SCP
+D) Trust Policy
+Resposta: A — Grupos simplificam a gestão de permissões.
+
+
+123. Um IAM group pode conter outro IAM group?
+A) Sim, com aninhamento ilimitado
+B) Não, grupos não podem ser aninhados
+C) Sim, até 3 níveis
+D) Somente em contas Organizations
+Resposta: B — IAM não suporta grupos aninhados.
+
+
+124. Qual serviço fornece um relatório de credenciais com o status de senhas, MFA e access keys?
+A) IAM Credential Report
+B) AWS Config
+C) Amazon Inspector
+D) AWS Health Dashboard
+Resposta: A — Relatório CSV com o estado das credenciais da conta.
+
+
+125. Qual recurso mostra quando uma permissão foi usada por último, ajudando a aplicar privilégio mínimo?
+A) IAM Access Advisor (last accessed information)
+B) CloudTrail Insights
+C) AWS Budgets
+D) Trusted Advisor
+Resposta: A — Permite remover permissões não utilizadas.
+
+
+126. Qual afirmação sobre a criptografia no Amazon S3 é correta?
+A) Todos os novos objetos são criptografados em repouso por padrão (SSE-S3)
+B) A criptografia deve ser sempre configurada manualmente
+C) Só é possível com CloudHSM
+D) Só é possível em buckets públicos
+Resposta: A — Desde 2023, SSE-S3 é aplicado por padrão a novos objetos.
+
+
+127. O que é SSE-KMS?
+A) Criptografia no lado do servidor com chaves gerenciadas no AWS KMS
+B) Criptografia no lado do cliente
+C) Criptografia em trânsito
+D) Assinatura de código
+Resposta: A — Permite controle de chave, auditoria via CloudTrail e políticas de chave.
+
+
+128. Qual serviço registra eventos de nível de dados (data events) do S3, como GetObject?
+A) AWS CloudTrail (com data events habilitados)
+B) Amazon CloudWatch Metrics
+C) AWS Config
+D) Amazon Macie
+Resposta: A — Data events precisam ser explicitamente ativados.
+
+
+129. Qual afirmação sobre logs do CloudTrail é correta?
+A) Podem ser entregues a um bucket S3 e integrados ao CloudWatch Logs
+B) Ficam disponíveis apenas por 24 horas
+C) Não podem ser centralizados entre contas
+D) São exclusivos do usuário root
+Resposta: A — Trilhas organizacionais permitem centralização multi-conta.
+
+
+130. Uma empresa precisa garantir que logs de auditoria não possam ser alterados. Qual recurso ajuda?
+A) S3 Object Lock e validação de integridade de log do CloudTrail
+B) EBS snapshots
+C) Security Groups
+D) AWS Batch
+Resposta: A — WORM no S3 e digest files garantem imutabilidade e integridade.
+
+
+131. Qual serviço notifica sobre eventos operacionais e de manutenção que afetam seus recursos?
+A) AWS Health Dashboard
+B) AWS Config
+C) Amazon Inspector
+D) AWS Artifact
+Resposta: A — Health Dashboard mostra eventos personalizados da sua conta.
+
+
+132. Qual afirmação sobre a segurança física da AWS é verdadeira?
+A) O cliente não tem acesso físico; a AWS fornece atestados por meio de auditorias de terceiros
+B) O cliente pode visitar e auditar o data center livremente
+C) A segurança física é do cliente
+D) Não há controles físicos
+Resposta: A — Conformidade é comprovada via relatórios SOC/ISO no Artifact.
+
+
+133. Qual conceito descreve a aplicação de várias camadas de controles de segurança?
+A) Defesa em profundidade
+B) Escalabilidade horizontal
+C) Multi-tenancy
+D) Elasticidade
+Resposta: A — Rede, host, aplicação, dados e identidade em camadas.
+
+
+134. Uma aplicação precisa acessar o S3 sem trafegar pela internet pública. Qual recurso usar?
+A) VPC Gateway Endpoint para S3
+B) NAT Gateway
+C) Internet Gateway
+D) Elastic IP
+Resposta: A — Endpoints mantêm o tráfego na rede AWS.
+
+
+135. Qual serviço é usado para inspecionar tráfego de rede na VPC com regras de IDS/IPS?
+A) AWS Network Firewall
+B) Security Group
+C) AWS WAF
+D) Amazon Route 53
+Resposta: A — Network Firewall oferece filtragem stateful e IPS na VPC.
+
+
+136. Qual recurso registra o tráfego IP que entra e sai das interfaces de rede da VPC?
+A) VPC Flow Logs
+B) CloudTrail
+C) AWS Config
+D) CloudWatch Alarms
+Resposta: A — Flow Logs capturam metadados de fluxo, não o payload.
+
+
+137. Uma organização exige que dados nunca saiam do Brasil. O que garante isso?
+A) Selecionar a Região de São Paulo e aplicar controles de residência de dados
+B) Habilitar CloudFront global
+C) Usar apenas serviços gerenciados
+D) Ativar MFA
+Resposta: A — Os dados permanecem na Região escolhida, salvo ação do cliente.
+
+
+138. A AWS move dados do cliente entre Regiões automaticamente?
+A) Não, o cliente controla a replicação entre Regiões
+B) Sim, sempre
+C) Sim, apenas para backup
+D) Apenas em contas Enterprise
+Resposta: A — Nenhuma replicação inter-região ocorre sem configuração do cliente.
+
+
+139. Qual serviço ajuda a aplicar padrões de configuração em novas contas automaticamente?
+A) AWS Control Tower
+B) AWS Artifact
+C) Amazon Macie
+D) AWS Batch
+Resposta: A — Account Factory provisiona contas com guardrails.
+
+
+140. Qual tipo de guardrail do Control Tower impede ações não conformes?
+A) Preventivo (implementado via SCP)
+B) Detectivo
+C) Corretivo
+D) Informativo
+Resposta: A — Guardrails preventivos bloqueiam a ação; detectivos apenas alertam.
+
+
+141. Qual serviço da AWS pode ser usado para gerenciar patches de sistemas operacionais em escala?
+A) AWS Systems Manager Patch Manager
+B) AWS Config
+C) Amazon GuardDuty
+D) AWS Shield
+Resposta: A — Patch Manager automatiza a aplicação de correções.
+
+
+142. Uma empresa quer eliminar o uso de chaves SSH para acesso a instâncias. Qual solução usar?
+A) AWS Systems Manager Session Manager
+B) Elastic IP
+C) NAT Gateway
+D) AWS Direct Connect
+Resposta: A — Session Manager dá shell auditado sem portas abertas nem chaves.
+
+
+143. Qual serviço fornece proteção de credenciais de aplicação com rotação e sem código embutido?
+A) AWS Secrets Manager
+B) Amazon S3
+C) AWS Glue
+D) Amazon SNS
+Resposta: A — A aplicação busca o segredo em runtime via API.
+
+
+144. No modelo de responsabilidade compartilhada, quem é responsável pela configuração de firewall de rede na VPC?
+A) O cliente
+B) A AWS
+C) Ambos igualmente
+D) O parceiro
+Resposta: A — Security Groups e NACLs são configurados pelo cliente.
+
+
+145. Qual afirmação sobre GuardDuty é correta?
+A) É baseado em logs, não requer agentes e é ativado com poucos cliques
+B) Requer instalação de agente em cada instância
+C) Substitui o WAF
+D) É gratuito indefinidamente
+Resposta: A — Detecção agentless a partir de fontes de log da AWS.
+
+
+146. Qual das opções é um achado típico do GuardDuty?
+A) Instância EC2 comunicando-se com um IP conhecido de mineração de criptomoeda
+B) Bucket S3 sem versionamento
+C) Instância superprovisionada
+D) Certificado expirando
+Resposta: A — GuardDuty foca em atividade maliciosa e comportamento anômalo.
+
+
+147. Qual serviço ajudaria a detectar um bucket S3 contendo números de cartão de crédito?
+A) Amazon Macie
+B) Amazon GuardDuty
+C) AWS Shield
+D) AWS Config
+Resposta: A — Macie classifica dados sensíveis, incluindo dados financeiros.
+
+
+148. Uma política IAM com `"Effect": "Allow", "Action": "s3:*", "Resource": "*"` viola qual princípio?
+A) Privilégio mínimo
+B) Alta disponibilidade
+C) Elasticidade
+D) Imutabilidade
+Resposta: A — Permissões amplas demais para todos os buckets.
+
+
+149. O que é uma resource-based policy?
+A) Política anexada diretamente ao recurso, como um bucket policy
+B) Política anexada a um usuário
+C) Um SCP
+D) Uma trust policy de role
+Resposta: A — Ex.: bucket policy, key policy do KMS, policy de fila SQS.
+
+
+150. Qual é a diferença entre autenticação e autorização?
+A) Autenticação valida quem você é; autorização define o que você pode fazer
+B) São a mesma coisa
+C) Autorização usa senha; autenticação usa política
+D) Autenticação só existe em SSO
+Resposta: A — Identidade versus permissão.
+
+
+151. Qual serviço permite hospedar um Active Directory gerenciado na AWS?
+A) AWS Directory Service (AWS Managed Microsoft AD)
+B) Amazon Cognito
+C) AWS IAM
+D) AWS Artifact
+Resposta: A — Diretório gerenciado compatível com AD.
+
+
+152. Qual boa prática se aplica a access keys de usuários IAM?
+A) Rotacionar periodicamente e remover as não utilizadas
+B) Nunca rotacionar
+C) Publicar em repositórios para facilitar o time
+D) Compartilhar entre aplicações
+Resposta: A — Rotação e remoção reduzem risco.
+
+
+153. Qual das opções descreve corretamente o AWS Trusted Advisor na categoria segurança?
+A) Verifica MFA no root, buckets com acesso público e portas abertas
+B) Faz varredura de CVEs no SO
+C) Substitui o GuardDuty
+D) Executa pentest
+Resposta: A — São checagens de configuração baseadas em boas práticas.
+
+
+154. Um cliente quer garantir que apenas conexões HTTPS acessem seu bucket. Qual recurso usar?
+A) Bucket policy com condição `aws:SecureTransport`
+B) Security Group
+C) NACL
+D) Route 53
+Resposta: A — Condição de política que nega tráfego não criptografado.
+
+
+155. Qual serviço protege aplicações contra bots maliciosos e scraping?
+A) AWS WAF (Bot Control)
+B) AWS Shield Standard
+C) Amazon Inspector
+D) AWS Config
+Resposta: A — O WAF possui regras gerenciadas de Bot Control.
+
+
+156. Qual é o papel do AWS Abuse Team?
+A) Tratar denúncias de uso abusivo de recursos AWS
+B) Emitir certificados SSL
+C) Gerenciar cobranças
+D) Aplicar patches
+Resposta: A — Recebe e investiga relatos de abuso.
+
+
+157. Uma empresa precisa comprovar conformidade PCI DSS aos auditores. Onde obter a documentação?
+A) AWS Artifact
+B) AWS Support Center
+C) AWS Marketplace
+D) AWS Health Dashboard
+Resposta: A — Artifact disponibiliza o AoC e outros documentos.
+
+
+158. Qual afirmação sobre conformidade na AWS é correta?
+A) A conformidade é herdada parcialmente, mas o cliente deve garantir a sua própria camada
+B) Usar a AWS torna o cliente automaticamente compliant
+C) A AWS assume a responsabilidade legal do cliente
+D) Conformidade não se aplica à nuvem
+Resposta: A — Herança de controles não elimina obrigações do cliente.
+
+
+159. Qual recurso limita o número de tentativas de login com senha fraca em usuários IAM?
+A) Password policy da conta
+B) Security Group
+C) SCP
+D) KMS key policy
+Resposta: A — Define complexidade, expiração e reuso de senha.
+
+
+160. Qual serviço ajuda a identificar recursos criados fora dos padrões após a criação?
+A) AWS Config Rules (detectivo)
+B) SCP (preventivo)
+C) IAM policy
+D) AWS Budgets
+Resposta: A — Config detecta desvios de configuração.
+
+
+161. Qual combinação melhor descreve uma estratégia de proteção de dados completa?
+A) Criptografia em repouso e em trânsito, controle de acesso, versionamento e backup
+B) Apenas senha forte
+C) Apenas firewall
+D) Apenas MFA
+Resposta: A — Camadas complementares de proteção.
+
+
+162. Qual serviço centraliza backups e políticas de retenção entre serviços AWS?
+A) AWS Backup
+B) Amazon S3 Glacier
+C) AWS DataSync
+D) AWS Storage Gateway
+Resposta: A — AWS Backup orquestra backups de EBS, RDS, DynamoDB, EFS e mais.
+
+
+======================================================================
+
+
+Domínio 3 — Tecnologia e Serviços de Nuvem (Q163–264)
+
+
+163. Quais são as três formas principais de interagir com a AWS?
+A) Console, AWS CLI e SDKs/APIs
+B) SSH, FTP e RDP
+C) Console, e-mail e telefone
+D) CLI, SNMP e SMTP
+Resposta: A — Interface web, linha de comando e programática.
+
+
+164. Qual serviço fornece capacidade de computação virtual redimensionável?
+A) Amazon EC2
+B) Amazon S3
+C) Amazon VPC
+D) AWS IAM
+Resposta: A — EC2 são máquinas virtuais na nuvem.
+
+
+165. Qual tipo de instância EC2 é otimizada para cargas com uso intensivo de CPU?
+A) Compute Optimized (família C)
+B) Memory Optimized (família R)
+C) Storage Optimized (família I)
+D) General Purpose (família T)
+Resposta: A — Famílias C são para processamento intensivo.
+
+
+166. Qual família de instâncias é indicada para bancos de dados in-memory?
+A) Memory Optimized (R, X)
+B) Compute Optimized (C)
+C) Accelerated Computing (P)
+D) Storage Optimized (D)
+Resposta: A — Alta proporção de memória por vCPU.
+
+
+167. Qual família de instâncias possui GPUs para machine learning?
+A) Accelerated Computing (P, G)
+B) T
+C) M
+D) I
+Resposta: A — Instâncias com aceleradores de hardware.
+
+
+168. O que é uma AMI?
+A) Um modelo com SO e configuração usado para lançar instâncias EC2
+B) Um tipo de volume
+C) Um serviço de rede
+D) Uma política IAM
+Resposta: A — Amazon Machine Image.
+
+
+169. Qual serviço de armazenamento em bloco é anexado a instâncias EC2?
+A) Amazon EBS
+B) Amazon S3
+C) Amazon EFS
+D) Amazon FSx
+Resposta: A — Elastic Block Store fornece volumes persistentes.
+
+
+170. Qual afirmação sobre volumes EBS é verdadeira?
+A) Estão vinculados a uma única Zona de Disponibilidade
+B) São replicados globalmente
+C) Podem ser anexados a instâncias em qualquer Região
+D) São efêmeros por padrão
+Resposta: A — Volume e instância devem estar na mesma AZ.
+
+
+171. O que acontece com um instance store ao parar a instância?
+A) Os dados são perdidos
+B) Os dados persistem
+C) É convertido em EBS
+D) É copiado para o S3
+Resposta: A — Instance store é armazenamento efêmero.
+
+
+172. Qual serviço fornece sistema de arquivos compartilhado NFS elástico para Linux?
+A) Amazon EFS
+B) Amazon EBS
+C) Amazon S3
+D) Amazon FSx for Windows
+Resposta: A — EFS é compartilhável entre múltiplas instâncias e AZs.
+
+
+173. Qual serviço fornece sistema de arquivos gerenciado compatível com SMB para Windows?
+A) Amazon FSx for Windows File Server
+B) Amazon EFS
+C) Amazon EBS
+D) Amazon S3
+Resposta: A — FSx entrega file system nativo Windows.
+
+
+174. Qual é a durabilidade projetada do Amazon S3 Standard?
+A) 99,999999999% (11 noves)
+B) 99,9%
+C) 99,99%
+D) 100%
+Resposta: A — Onze noves de durabilidade.
+
+
+175. Qual classe de armazenamento S3 é ideal para dados acessados com frequência imprevisível, otimizando custo automaticamente?
+A) S3 Intelligent-Tiering
+B) S3 Standard
+C) S3 Glacier Deep Archive
+D) S3 One Zone-IA
+Resposta: A — Move objetos entre camadas conforme o padrão de acesso.
+
+
+176. Qual classe S3 tem o menor custo de armazenamento e maior tempo de recuperação?
+A) S3 Glacier Deep Archive
+B) S3 Glacier Flexible Retrieval
+C) S3 Standard-IA
+D) S3 Express One Zone
+Resposta: A — Recuperação em até 12 horas, custo mínimo.
+
+
+177. Qual classe S3 armazena dados em uma única AZ, com custo menor e menor resiliência?
+A) S3 One Zone-IA
+B) S3 Standard
+C) S3 Glacier
+D) S3 Intelligent-Tiering
+Resposta: A — Adequada para dados recriáveis.
+
+
+178. Qual recurso do S3 protege contra exclusão acidental mantendo versões anteriores dos objetos?
+A) Versionamento
+B) Lifecycle policy
+C) Replicação
+D) Transfer Acceleration
+Resposta: A — Cada sobrescrita ou exclusão preserva a versão anterior.
+
+
+179. Qual recurso do S3 move objetos automaticamente entre classes conforme a idade?
+A) Lifecycle policy
+B) Bucket policy
+C) Object Lock
+D) Event notification
+Resposta: A — Regras de ciclo de vida por transição e expiração.
+
+
+180. Qual recurso do S3 acelera uploads de longa distância usando as edge locations?
+A) S3 Transfer Acceleration
+B) S3 Select
+C) Multipart Upload
+D) S3 Batch Operations
+Resposta: A — Usa a rede da borda do CloudFront.
+
+
+181. Qual serviço permite consultar dados diretamente no S3 usando SQL, sem servidores?
+A) Amazon Athena
+B) Amazon Redshift
+C) Amazon RDS
+D) AWS Glue
+Resposta: A — Athena é serverless e cobra por dados escaneados.
+
+
+182. Qual serviço é um data warehouse gerenciado para análise em petabytes?
+A) Amazon Redshift
+B) Amazon DynamoDB
+C) Amazon ElastiCache
+D) Amazon Neptune
+Resposta: A — Redshift é colunar e otimizado para OLAP.
+
+
+183. Qual serviço é um banco de dados NoSQL de chave-valor com latência de milissegundos de um dígito?
+A) Amazon DynamoDB
+B) Amazon RDS
+C) Amazon Aurora
+D) Amazon Redshift
+Resposta: A — DynamoDB é serverless e escala automaticamente.
+
+
+184. Qual serviço oferece bancos relacionais gerenciados compatíveis com MySQL e PostgreSQL com performance superior?
+A) Amazon Aurora
+B) Amazon DynamoDB
+C) Amazon DocumentDB
+D) Amazon Keyspaces
+Resposta: A — Aurora é o engine proprietário de alta performance da AWS.
+
+
+185. Qual recurso do Amazon RDS aumenta a disponibilidade com uma réplica sincronizada em outra AZ?
+A) Multi-AZ deployment
+B) Read Replica
+C) Snapshot
+D) Aurora Serverless
+Resposta: A — Multi-AZ é para alta disponibilidade, com failover automático.
+
+
+186. Qual recurso do RDS é usado para escalar leitura?
+A) Read Replicas
+B) Multi-AZ
+C) Backup automatizado
+D) Parameter Group
+Resposta: A — Réplicas de leitura distribuem consultas SELECT.
+
+
+187. Qual serviço fornece cache em memória compatível com Redis e Memcached?
+A) Amazon ElastiCache
+B) Amazon DynamoDB Accelerator
+C) Amazon Neptune
+D) Amazon Timestream
+Resposta: A — ElastiCache reduz latência e carga no banco.
+
+
+188. Qual serviço é um banco de dados de grafos gerenciado?
+A) Amazon Neptune
+B) Amazon DocumentDB
+C) Amazon QLDB
+D) Amazon Timestream
+Resposta: A — Neptune é otimizado para relacionamentos e consultas de grafo.
+
+
+189. Qual serviço é compatível com MongoDB?
+A) Amazon DocumentDB
+B) Amazon DynamoDB
+C) Amazon Aurora
+D) Amazon Keyspaces
+Resposta: A — DocumentDB é orientado a documentos.
+
+
+190. Qual serviço migra bancos de dados para a AWS com mínima indisponibilidade?
+A) AWS Database Migration Service (DMS)
+B) AWS DataSync
+C) AWS Snowball
+D) AWS Glue
+Resposta: A — DMS suporta migrações homogêneas e heterogêneas (com SCT).
+
+
+191. Qual serviço é uma CDN global da AWS?
+A) Amazon CloudFront
+B) AWS Global Accelerator
+C) Amazon Route 53
+D) Elastic Load Balancing
+Resposta: A — CloudFront distribui conteúdo pelas edge locations.
+
+
+192. Qual serviço melhora a performance de aplicações TCP/UDP usando a rede global da AWS com IPs anycast?
+A) AWS Global Accelerator
+B) Amazon CloudFront
+C) AWS Direct Connect
+D) Amazon VPC Peering
+Resposta: A — Global Accelerator otimiza roteamento até o endpoint mais próximo.
+
+
+193. Qual serviço é o DNS gerenciado da AWS, com registro de domínios?
+A) Amazon Route 53
+B) AWS Directory Service
+C) Amazon CloudFront
+D) AWS Certificate Manager
+Resposta: A — Route 53 também faz health checks e roteamento avançado.
+
+
+194. Qual política de roteamento do Route 53 direciona usuários ao endpoint com menor latência?
+A) Latency-based routing
+B) Weighted routing
+C) Failover routing
+D) Geolocation routing
+Resposta: A — Escolhe a Região com melhor tempo de resposta.
+
+
+195. Qual política do Route 53 divide o tráfego em percentuais entre endpoints?
+A) Weighted
+B) Simple
+C) Multivalue
+D) Geoproximity
+Resposta: A — Útil para deploys canário e testes A/B.
+
+
+196. O que é uma Amazon VPC?
+A) Uma rede virtual isolada logicamente na AWS
+B) Um serviço de CDN
+C) Um firewall gerenciado
+D) Um banco de dados
+Resposta: A — Virtual Private Cloud é a rede definida pelo cliente.
+
+
+197. Qual componente permite que instâncias em sub-rede privada acessem a internet para atualizações, sem receber conexões de entrada?
+A) NAT Gateway
+B) Internet Gateway
+C) VPC Endpoint
+D) Transit Gateway
+Resposta: A — NAT permite tráfego de saída apenas.
+
+
+198. Qual componente conecta uma VPC à internet?
+A) Internet Gateway
+B) NAT Gateway
+C) Virtual Private Gateway
+D) Customer Gateway
+Resposta: A — IGW é o ponto de saída e entrada para a internet pública.
+
+
+199. Qual serviço fornece conexão de rede dedicada e privada entre o data center e a AWS?
+A) AWS Direct Connect
+B) AWS Site-to-Site VPN
+C) AWS Transit Gateway
+D) AWS PrivateLink
+Resposta: A — Conexão física dedicada, com banda consistente.
+
+
+200. Qual é a principal vantagem do Direct Connect sobre uma VPN pela internet?
+A) Latência mais consistente e maior largura de banda dedicada
+B) É mais barato para pequenos volumes
+C) É configurado em minutos
+D) Não requer equipamento
+Resposta: A — VPN é mais rápida de implantar; DX é mais estável.
+
+
+201. Qual serviço simplifica a conexão de centenas de VPCs e redes on-premises em um hub central?
+A) AWS Transit Gateway
+B) VPC Peering
+C) Internet Gateway
+D) AWS Global Accelerator
+Resposta: A — Evita a malha complexa de peerings.
+
+
+202. Qual recurso conecta duas VPCs diretamente?
+A) VPC Peering
+B) NAT Gateway
+C) Internet Gateway
+D) Route 53
+Resposta: A — Peering permite comunicação privada entre VPCs.
+
+
+203. Qual serviço expõe um serviço privado da sua VPC para outras VPCs sem usar a internet?
+A) AWS PrivateLink
+B) VPC Peering
+C) Direct Connect
+D) CloudFront
+Resposta: A — PrivateLink usa interface endpoints.
+
+
+204. Qual serviço distribui tráfego entre múltiplos destinos, aumentando disponibilidade?
+A) Elastic Load Balancing
+B) Auto Scaling
+C) Route 53 Resolver
+D) AWS Batch
+Resposta: A — ELB balanceia entre instâncias, containers e IPs.
+
+
+205. Qual tipo de load balancer opera na camada 7 e faz roteamento por path e host?
+A) Application Load Balancer
+B) Network Load Balancer
+C) Gateway Load Balancer
+D) Classic Load Balancer
+Resposta: A — ALB entende HTTP/HTTPS.
+
+
+206. Qual load balancer é indicado para altíssima performance TCP/UDP com IP estático?
+A) Network Load Balancer
+B) Application Load Balancer
+C) Gateway Load Balancer
+D) Nenhum
+Resposta: A — NLB opera na camada 4 com latência ultrabaixa.
+
+
+207. Qual serviço ajusta automaticamente a quantidade de instâncias EC2 conforme a demanda?
+A) Amazon EC2 Auto Scaling
+B) Elastic Load Balancing
+C) AWS Lambda
+D) Amazon CloudWatch
+Resposta: A — Auto Scaling Groups com políticas de escalonamento.
+
+
+208. O que é uma política de target tracking scaling?
+A) Manter uma métrica (ex.: 60% de CPU) em um valor alvo, ajustando a capacidade
+B) Escalar em horários fixos
+C) Escalar manualmente
+D) Escalar por passos definidos
+Resposta: A — A mais simples e recomendada para a maioria dos casos.
+
+
+209. Qual serviço executa código sem provisionar servidores, cobrando por requisição e duração?
+A) AWS Lambda
+B) Amazon EC2
+C) AWS Batch
+D) Amazon Lightsail
+Resposta: A — Lambda é FaaS orientado a eventos.
+
+
+210. Qual é o tempo máximo de execução de uma função Lambda?
+A) 15 minutos
+B) 5 minutos
+C) 1 hora
+D) Ilimitado
+Resposta: A — Timeout máximo de 900 segundos.
+
+
+211. Qual serviço orquestra containers Docker de forma gerenciada e nativa da AWS?
+A) Amazon ECS
+B) Amazon EKS
+C) AWS Fargate
+D) Amazon EC2
+Resposta: A — Elastic Container Service é o orquestrador proprietário AWS.
+
+
+212. Qual serviço fornece Kubernetes gerenciado?
+A) Amazon EKS
+B) Amazon ECS
+C) AWS Batch
+D) Amazon Lightsail
+Resposta: A — Elastic Kubernetes Service.
+
+
+213. O que é AWS Fargate?
+A) Mecanismo de compute serverless para containers, sem gerenciar EC2
+B) Um tipo de instância
+C) Um registro de imagens
+D) Um balanceador
+Resposta: A — Fargate remove a gestão de nós.
+
+
+214. Qual serviço armazena imagens de container na AWS?
+A) Amazon ECR
+B) Amazon S3
+C) AWS CodeArtifact
+D) Amazon EFS
+Resposta: A — Elastic Container Registry.
+
+
+215. Qual serviço oferece servidores virtuais simplificados com preço mensal fixo, ideal para sites pequenos?
+A) Amazon Lightsail
+B) Amazon EC2
+C) AWS Elastic Beanstalk
+D) AWS App Runner
+Resposta: A — Lightsail agrupa compute, storage e rede em planos fixos.
+
+
+216. Qual serviço implanta e gerencia automaticamente a infraestrutura de uma aplicação web a partir do código?
+A) AWS Elastic Beanstalk
+B) AWS CloudFormation
+C) AWS CodeDeploy
+D) AWS OpsWorks
+Resposta: A — Beanstalk é PaaS: você envia o código, ele provisiona o ambiente.
+
+
+217. Qual serviço executa jobs de processamento em lote em escala?
+A) AWS Batch
+B) AWS Lambda
+C) Amazon SQS
+D) AWS Step Functions
+Resposta: A — Batch gerencia filas e provisionamento para jobs.
+
+
+218. Qual serviço orquestra fluxos de trabalho com máquinas de estado visuais?
+A) AWS Step Functions
+B) Amazon SQS
+C) Amazon EventBridge
+D) AWS Glue
+Resposta: A — Step Functions coordena etapas com retry e tratamento de erro.
+
+
+219. Qual serviço é um barramento de eventos serverless que conecta aplicações SaaS e AWS?
+A) Amazon EventBridge
+B) Amazon SQS
+C) Amazon SNS
+D) Amazon MQ
+Resposta: A — EventBridge roteia eventos por regras.
+
+
+220. Qual serviço é uma fila de mensagens totalmente gerenciada com modelo de polling?
+A) Amazon SQS
+B) Amazon SNS
+C) Amazon Kinesis
+D) AWS Step Functions
+Resposta: A — Simple Queue Service desacopla componentes.
+
+
+221. Qual serviço usa o modelo publish/subscribe para enviar notificações a múltiplos assinantes?
+A) Amazon SNS
+B) Amazon SQS
+C) Amazon SES
+D) Amazon Connect
+Resposta: A — Simple Notification Service faz fan-out.
+
+
+222. Qual serviço é usado para envio de e-mails transacionais em escala?
+A) Amazon SES
+B) Amazon SNS
+C) Amazon WorkMail
+D) Amazon Pinpoint
+Resposta: A — Simple Email Service.
+
+
+223. Qual serviço processa dados de streaming em tempo real?
+A) Amazon Kinesis Data Streams
+B) Amazon Athena
+C) AWS Glue
+D) Amazon Redshift
+Resposta: A — Kinesis ingere e processa fluxos contínuos.
+
+
+224. Qual serviço entrega dados de streaming diretamente a destinos como S3 e Redshift, sem código?
+A) Amazon Data Firehose
+B) Kinesis Data Streams
+C) Amazon MSK
+D) AWS DataSync
+Resposta: A — Firehose é totalmente gerenciado e near-real-time.
+
+
+225. Qual serviço é um Apache Kafka gerenciado?
+A) Amazon MSK
+B) Amazon SQS
+C) Amazon MQ
+D) Amazon Kinesis
+Resposta: A — Managed Streaming for Apache Kafka.
+
+
+226. Qual serviço é um ETL serverless com catálogo de dados?
+A) AWS Glue
+B) Amazon Athena
+C) AWS Lambda
+D) Amazon EMR
+Resposta: A — Glue descobre, cataloga e transforma dados.
+
+
+227. Qual serviço executa frameworks de big data como Spark e Hadoop em clusters gerenciados?
+A) Amazon EMR
+B) Amazon Redshift
+C) AWS Glue
+D) Amazon Athena
+Resposta: A — Elastic MapReduce.
+
+
+228. Qual serviço cria dashboards e relatórios de BI na nuvem?
+A) Amazon QuickSight
+B) Amazon Athena
+C) AWS Glue
+D) Amazon CloudWatch
+Resposta: A — QuickSight é o serviço de business intelligence.
+
+
+229. Qual serviço é a plataforma gerenciada para construir, treinar e implantar modelos de machine learning?
+A) Amazon SageMaker
+B) Amazon Rekognition
+C) Amazon Comprehend
+D) Amazon Bedrock
+Resposta: A — SageMaker cobre todo o ciclo de vida de ML.
+
+
+230. Qual serviço analisa imagens e vídeos para detectar objetos, faces e texto?
+A) Amazon Rekognition
+B) Amazon Textract
+C) Amazon Polly
+D) Amazon Lex
+Resposta: A — Visão computacional pronta para uso.
+
+
+231. Qual serviço extrai texto e dados estruturados de documentos digitalizados?
+A) Amazon Textract
+B) Amazon Rekognition
+C) Amazon Transcribe
+D) Amazon Translate
+Resposta: A — Textract faz OCR com extração de formulários e tabelas.
+
+
+232. Qual serviço converte texto em fala natural?
+A) Amazon Polly
+B) Amazon Transcribe
+C) Amazon Lex
+D) Amazon Comprehend
+Resposta: A — Polly é text-to-speech.
+
+
+233. Qual serviço transcreve áudio em texto?
+A) Amazon Transcribe
+B) Amazon Polly
+C) Amazon Translate
+D) Amazon Kendra
+Resposta: A — Speech-to-text, com suporte a múltiplos idiomas.
+
+
+234. Qual serviço faz tradução automática de idiomas?
+A) Amazon Translate
+B) Amazon Comprehend
+C) Amazon Polly
+D) Amazon Lex
+Resposta: A — Tradução neural gerenciada.
+
+
+235. Qual serviço faz processamento de linguagem natural para extrair entidades e sentimento de textos?
+A) Amazon Comprehend
+B) Amazon Translate
+C) Amazon Textract
+D) Amazon Forecast
+Resposta: A — NLP com análise de sentimento e tópicos.
+
+
+236. Qual serviço cria chatbots conversacionais com voz e texto?
+A) Amazon Lex
+B) Amazon Connect
+C) Amazon Polly
+D) Amazon Kendra
+Resposta: A — Lex é o motor de conversação (mesma tecnologia da Alexa).
+
+
+237. Qual serviço é um contact center na nuvem?
+A) Amazon Connect
+B) Amazon Chime
+C) Amazon SES
+D) Amazon Lex
+Resposta: A — Connect é a central de atendimento omnichannel.
+
+
+238. Qual serviço fornece busca inteligente empresarial com linguagem natural?
+A) Amazon Kendra
+B) Amazon Athena
+C) Amazon OpenSearch Service
+D) Amazon Comprehend
+Resposta: A — Kendra é busca corporativa baseada em ML.
+
+
+239. Qual serviço permite acessar modelos de fundação (foundation models) de vários provedores via API gerenciada?
+A) Amazon Bedrock
+B) Amazon SageMaker Studio
+C) Amazon Q
+D) Amazon Personalize
+Resposta: A — Bedrock oferece FMs serverless para IA generativa.
+
+
+240. Qual serviço é um assistente de IA generativa da AWS para negócios e desenvolvimento?
+A) Amazon Q
+B) Amazon Lex
+C) Amazon Kendra
+D) Amazon Polly
+Resposta: A — Amazon Q atua em desenvolvimento e em dados corporativos.
+
+
+241. Qual serviço gera recomendações personalizadas em tempo real?
+A) Amazon Personalize
+B) Amazon Forecast
+C) Amazon Fraud Detector
+D) Amazon Comprehend
+Resposta: A — Mesma tecnologia de recomendação da Amazon.com.
+
+
+242. Qual serviço monitora métricas, coleta logs e dispara alarmes?
+A) Amazon CloudWatch
+B) AWS CloudTrail
+C) AWS Config
+D) AWS X-Ray
+Resposta: A — CloudWatch é a plataforma de observabilidade.
+
+
+243. Qual serviço faz rastreamento distribuído para depurar aplicações de microsserviços?
+A) AWS X-Ray
+B) Amazon CloudWatch Logs
+C) AWS CloudTrail
+D) Amazon Inspector
+Resposta: A — X-Ray mostra o caminho da requisição e gargalos.
+
+
+244. Qual é a diferença central entre CloudWatch e CloudTrail?
+A) CloudWatch monitora performance; CloudTrail audita chamadas de API
+B) São o mesmo serviço
+C) CloudTrail monitora CPU
+D) CloudWatch registra logins
+Resposta: A — "O que está acontecendo" versus "quem fez o quê".
+
+
+245. Qual serviço automatiza operações em frotas de servidores, como inventário e execução de comandos?
+A) AWS Systems Manager
+B) AWS Config
+C) AWS OpsWorks
+D) AWS Batch
+Resposta: A — SSM inclui Run Command, Inventory, Patch Manager e Parameter Store.
+
+
+246. Qual serviço é um repositório Git gerenciado da AWS?
+A) AWS CodeCommit
+B) AWS CodeBuild
+C) AWS CodeArtifact
+D) AWS CodePipeline
+Resposta: A — Repositório privado compatível com Git.
+
+
+247. Qual serviço compila código e executa testes em um pipeline?
+A) AWS CodeBuild
+B) AWS CodeDeploy
+C) AWS CodeCommit
+D) AWS CodePipeline
+Resposta: A — Build serverless com cobrança por minuto.
+
+
+248. Qual serviço automatiza a implantação de aplicações em EC2, Lambda e ECS?
+A) AWS CodeDeploy
+B) AWS CodeBuild
+C) AWS CloudFormation
+D) AWS Amplify
+Resposta: A — Suporta blue/green e canário.
+
+
+249. Qual serviço orquestra o fluxo completo de CI/CD entre etapas?
+A) AWS CodePipeline
+B) AWS CodeBuild
+C) AWS CodeCommit
+D) AWS Step Functions
+Resposta: A — Pipeline com estágios de source, build, test e deploy.
+
+
+250. Qual serviço facilita a criação de aplicações web e mobile full-stack com hosting e backend?
+A) AWS Amplify
+B) AWS App Runner
+C) Amazon Lightsail
+D) AWS Elastic Beanstalk
+Resposta: A — Amplify integra frontend, hosting e serviços de backend.
+
+
+251. Qual serviço cria, publica e gerencia APIs REST, HTTP e WebSocket?
+A) Amazon API Gateway
+B) AWS AppSync
+C) Elastic Load Balancing
+D) Amazon CloudFront
+Resposta: A — API Gateway inclui throttling, cache e autorização.
+
+
+252. Qual serviço fornece APIs GraphQL gerenciadas?
+A) AWS AppSync
+B) Amazon API Gateway
+C) AWS Amplify
+D) Amazon Cognito
+Resposta: A — AppSync é o serviço GraphQL da AWS.
+
+
+253. Qual dispositivo é usado para transferir petabytes de dados fisicamente para a AWS?
+A) AWS Snowball Edge
+B) AWS DataSync
+C) AWS Storage Gateway
+D) AWS Direct Connect
+Resposta: A — Appliance físico enviado ao cliente.
+
+
+254. Qual dispositivo da família Snow é o menor e mais portátil?
+A) AWS Snowcone
+B) AWS Snowball
+C) AWS Snowmobile
+D) AWS Outposts
+Resposta: A — Snowcone é pequeno e resistente, para campo.
+
+
+255. Qual serviço replica dados entre on-premises e AWS pela rede, de forma automatizada?
+A) AWS DataSync
+B) AWS Snowball
+C) AWS Transfer Family
+D) Amazon S3 Replication
+Resposta: A — DataSync acelera transferências online.
+
+
+256. Qual serviço permite que sistemas on-premises usem armazenamento AWS com protocolos locais (NFS, SMB, iSCSI)?
+A) AWS Storage Gateway
+B) Amazon EFS
+C) AWS DataSync
+D) Amazon FSx
+Resposta: A — Gateway híbrido com cache local.
+
+
+257. Qual serviço oferece transferência de arquivos via SFTP, FTPS e FTP para o S3?
+A) AWS Transfer Family
+B) AWS DataSync
+C) AWS Snowball
+D) Amazon Lightsail
+Resposta: A — Endpoints gerenciados de transferência de arquivos.
+
+
+258. Qual serviço fornece desktops virtuais gerenciados?
+A) Amazon WorkSpaces
+B) Amazon AppStream 2.0
+C) Amazon Connect
+D) Amazon Lightsail
+Resposta: A — VDI gerenciado pela AWS.
+
+
+259. Qual serviço faz streaming de aplicações individuais para o navegador?
+A) Amazon AppStream 2.0
+B) Amazon WorkSpaces
+C) Amazon CloudFront
+D) AWS Amplify
+Resposta: A — Entrega apenas a aplicação, não o desktop completo.
+
+
+260. Qual serviço ajuda a descobrir e planejar migrações a partir do inventário on-premises?
+A) AWS Application Discovery Service
+B) AWS DMS
+C) AWS Migration Hub Refactor Spaces
+D) AWS Snowball
+Resposta: A — Coleta dados de utilização e dependências.
+
+
+261. Qual serviço centraliza o acompanhamento do progresso de migrações?
+A) AWS Migration Hub
+B) AWS Config
+C) AWS Control Tower
+D) AWS Artifact
+Resposta: A — Visão única de todas as migrações.
+
+
+262. Qual serviço automatiza o rehost de servidores para a AWS (lift-and-shift)?
+A) AWS Application Migration Service (MGN)
+B) AWS DMS
+C) AWS DataSync
+D) AWS Backup
+Resposta: A — MGN faz replicação em bloco e cutover automatizado.
+
+
+263. Qual serviço permite comprar e implantar software de terceiros com faturamento na conta AWS?
+A) AWS Marketplace
+B) AWS Artifact
+C) AWS Service Catalog
+D) AWS Partner Network
+Resposta: A — Catálogo de AMIs, SaaS e containers de parceiros.
+
+
+264. Qual serviço permite que a TI publique um catálogo aprovado de produtos para os usuários internos provisionarem?
+A) AWS Service Catalog
+B) AWS Marketplace
+C) AWS Config
+D) AWS Organizations
+Resposta: A — Governança de autoatendimento com templates aprovados.
+
+
+======================================================================
+
+
+Domínio 4 — Cobrança, Preços e Suporte (Q265–300)
+
+
+265. Qual modelo de precificação do EC2 oferece o maior desconto em troca de compromisso de 1 ou 3 anos?
+A) Reserved Instances / Savings Plans
+B) On-Demand
+C) Spot Instances
+D) Dedicated Hosts
+Resposta: A — Até cerca de 72% de desconto com compromisso.
+
+
+266. Qual modelo de precificação usa capacidade excedente com desconto de até 90%, podendo ser interrompido?
+A) Spot Instances
+B) On-Demand
+C) Reserved Instances
+D) Savings Plans
+Resposta: A — Ideal para cargas tolerantes a interrupção.
+
+
+267. Qual modelo é mais adequado para uma carga de trabalho nova, imprevisível e de curta duração?
+A) On-Demand
+B) Reserved Instances de 3 anos
+C) Dedicated Hosts
+D) Spot com carga crítica
+Resposta: A — Flexibilidade sem compromisso.
+
+
+268. Qual opção oferece servidor físico dedicado, útil para licenças por socket?
+A) Dedicated Hosts
+B) Dedicated Instances
+C) Spot Instances
+D) Savings Plans
+Resposta: A — Dá visibilidade de sockets e cores para BYOL.
+
+
+269. Qual é a diferença entre Savings Plans e Reserved Instances?
+A) Savings Plans comprometem gasto por hora com mais flexibilidade de família/região
+B) São idênticos
+C) RI é serverless
+D) Savings Plans só valem para S3
+Resposta: A — Savings Plans são mais flexíveis; RIs são atreladas a atributos específicos.
+
+
+270. Qual tipo de Savings Plan cobre EC2, Lambda e Fargate?
+A) Compute Savings Plans
+B) EC2 Instance Savings Plans
+C) SageMaker Savings Plans
+D) Reserved Capacity
+Resposta: A — Compute SP é o mais flexível.
+
+
+271. Quais são os três fatores principais de custo na AWS?
+A) Computação, armazenamento e transferência de dados de saída
+B) Usuários, contas e regiões
+C) Suporte, tags e alarmes
+D) Licenças, energia e refrigeração
+Resposta: A — O tráfego de entrada geralmente é gratuito.
+
+
+272. A transferência de dados de entrada (inbound) para a AWS normalmente é:
+A) Gratuita
+B) Cobrada por GB
+C) Cobrada por hora
+D) Cobrada apenas em regiões novas
+Resposta: A — O custo relevante é o egress.
+
+
+273. Qual ferramenta ajuda a estimar o custo de uma arquitetura antes de implantá-la?
+A) AWS Pricing Calculator
+B) AWS Cost Explorer
+C) AWS Budgets
+D) AWS Billing Conductor
+Resposta: A — Estimativas de custo baseadas em configuração.
+
+
+274. Qual ferramenta permite visualizar e analisar histórico de custos e prever gastos futuros?
+A) AWS Cost Explorer
+B) AWS Pricing Calculator
+C) AWS Artifact
+D) AWS Trusted Advisor
+Resposta: A — Gráficos, filtros e previsão de até 12 meses.
+
+
+275. Qual serviço envia alertas quando o gasto ou o uso ultrapassa um limite definido?
+A) AWS Budgets
+B) AWS Cost Explorer
+C) Amazon CloudWatch Logs
+D) AWS Config
+Resposta: A — Suporta orçamentos de custo, uso, RI/SP e alertas.
+
+
+276. Qual relatório oferece o maior nível de detalhe sobre o uso e a cobrança, linha por linha?
+A) AWS Cost and Usage Report (CUR)
+B) Cost Explorer
+C) Budgets Report
+D) Trusted Advisor
+Resposta: A — CUR é entregue no S3 e usado em BI.
+
+
+277. Qual recurso do AWS Organizations combina o uso de várias contas para obter descontos por volume?
+A) Consolidated Billing
+B) Service Control Policies
+C) Account Factory
+D) Tag Policies
+Resposta: A — O uso agregado ajuda a atingir faixas de preço melhores.
+
+
+278. Qual benefício adicional a cobrança consolidada oferece?
+A) Compartilhamento de Reserved Instances e Savings Plans entre contas da organização
+B) Desativação de auditoria
+C) Suporte Enterprise gratuito
+D) Isenção de impostos
+Resposta: A — Benefícios de compromisso são compartilhados.
+
+
+279. Qual recurso ajuda a atribuir custos a departamentos ou projetos?
+A) Cost allocation tags
+B) Security Groups
+C) IAM roles
+D) VPC Flow Logs
+Resposta: A — Tags ativadas no console de faturamento aparecem nos relatórios.
+
+
+280. Qual é a diferença entre AWS-generated tags e user-defined tags?
+A) As primeiras são criadas automaticamente pela AWS (ex.: createdBy); as segundas são definidas pelo cliente
+B) Não há diferença
+C) User-defined não aparecem em relatórios
+D) AWS-generated custam a mais
+Resposta: A — Ambas podem ser ativadas para alocação de custos.
+
+
+281. Qual serviço detecta gastos anômalos usando machine learning?
+A) AWS Cost Anomaly Detection
+B) AWS Budgets
+C) Amazon GuardDuty
+D) AWS Config
+Resposta: A — Alerta sobre desvios inesperados de custo.
+
+
+282. Qual categoria do Trusted Advisor identifica instâncias EC2 subutilizadas?
+A) Otimização de custos
+B) Segurança
+C) Tolerância a falhas
+D) Limites de serviço
+Resposta: A — Recomenda redimensionar ou desligar recursos ociosos.
+
+
+283. Quais checagens do Trusted Advisor estão disponíveis em todos os planos, inclusive Basic?
+A) Um conjunto limitado, incluindo checagens de segurança e de cotas de serviço
+B) Todas as checagens
+C) Nenhuma
+D) Apenas custo
+Resposta: A — O conjunto completo requer Business ou superior.
+
+
+284. Quais são os planos de suporte AWS?
+A) Basic, Developer, Business, Enterprise On-Ramp e Enterprise
+B) Free, Silver, Gold, Platinum
+C) Basic, Pro, Premium
+D) Standard e Advanced
+Resposta: A — Cinco níveis.
+
+
+285. Qual é o plano de suporte incluído gratuitamente em todas as contas?
+A) Basic
+B) Developer
+C) Business
+D) Enterprise
+Resposta: A — Inclui documentação, fóruns e suporte a faturamento e conta.
+
+
+286. A partir de qual plano de suporte o cliente tem acesso a um Technical Account Manager (TAM) designado?
+A) Enterprise On-Ramp (pool) e Enterprise (designado)
+B) Developer
+C) Business
+D) Basic
+Resposta: A — TAM designado é exclusivo do Enterprise.
+
+
+287. Qual plano de suporte é o mínimo para abrir casos técnicos com resposta em menos de 1 hora para sistema de produção inoperante?
+A) Business
+B) Developer
+C) Basic
+D) Nenhum
+Resposta: A — Business atende produção inoperante em até 1 hora.
+
+
+288. Qual plano de suporte é o mínimo que permite abrir casos técnicos?
+A) Developer
+B) Basic
+C) Business
+D) Enterprise
+Resposta: A — Developer oferece suporte técnico em horário comercial por e-mail.
+
+
+289. Qual plano de suporte inclui acesso 24x7 a engenheiros por telefone, chat e e-mail, além do Trusted Advisor completo?
+A) Business
+B) Developer
+C) Basic
+D) Nenhum
+Resposta: A — Business é o primeiro nível com suporte 24x7.
+
+
+290. Qual benefício é exclusivo dos planos Enterprise On-Ramp e Enterprise?
+A) Suporte a gerenciamento de incidentes críticos e revisões arquiteturais aprofundadas
+B) Acesso ao console
+C) Cobrança consolidada
+D) Uso do Cost Explorer
+Resposta: A — Inclui Incident Detection and Response e apoio proativo.
+
+
+291. Qual tempo de resposta o suporte Enterprise garante para um caso crítico de negócio inoperante?
+A) 15 minutos
+B) 1 hora
+C) 4 horas
+D) 12 horas
+Resposta: A — Business-critical system down: 15 minutos.
+
+
+292. Qual recurso do AWS Free Tier oferece uso gratuito perpétuo dentro de limites?
+A) Always Free (ex.: 1 milhão de requisições Lambda/mês)
+B) 12 meses gratuitos
+C) Trials de curta duração
+D) Créditos promocionais
+Resposta: A — O Free Tier tem três tipos: 12 meses, trials e always free.
+
+
+293. Qual serviço permite criar faturamento personalizado para unidades de negócio ou revendedores?
+A) AWS Billing Conductor
+B) AWS Budgets
+C) AWS Cost Explorer
+D) AWS Organizations
+Resposta: A — Permite taxas e agrupamentos customizados de cobrança.
+
+
+294. Um cliente quer reduzir custos de armazenamento de logs antigos raramente acessados. O que recomendar?
+A) Regras de ciclo de vida movendo objetos para Glacier Deep Archive
+B) Aumentar a classe para S3 Standard
+C) Habilitar Transfer Acceleration
+D) Migrar para EBS io2
+Resposta: A — Arquivamento reduz drasticamente o custo por GB.
+
+
+295. Qual ação reduz custos de uma instância EC2 usada apenas em horário comercial?
+A) Desligar ou usar agendamento de start/stop fora do horário
+B) Comprar RI de 3 anos
+C) Adicionar Elastic IP
+D) Habilitar Multi-AZ
+Resposta: A — On-demand cobra somente pelo tempo em execução.
+
+
+296. Qual é a implicação de custo de um Elastic IP não associado a uma instância em execução?
+A) Gera cobrança por hora enquanto ficar ocioso
+B) É sempre gratuito
+C) É cobrado por GB
+D) É cobrado apenas na criação
+Resposta: A — A AWS cobra IPs públicos ociosos para incentivar liberação.
+
+
+297. Onde o cliente acompanha faturas, métodos de pagamento e detalhes de cobrança?
+A) AWS Billing and Cost Management Console
+B) AWS Artifact
+C) AWS Support Center
+D) AWS Marketplace
+Resposta: A — Console dedicado a faturamento.
+
+
+298. Qual serviço fornece cotas de serviço e permite solicitar aumentos de limites?
+A) Service Quotas
+B) AWS Config
+C) AWS Budgets
+D) Trusted Advisor
+Resposta: A — Visualização e solicitação centralizada de aumento de cotas.
+
+
+299. Qual programa reúne consultorias e ISVs certificados para apoiar clientes AWS?
+A) AWS Partner Network (APN)
+B) AWS Marketplace
+C) AWS Activate
+D) AWS Artifact
+Resposta: A — Consulting e Technology Partners.
+
+
+300. Qual programa oferece créditos e suporte para startups na AWS?
+A) AWS Activate
+B) AWS Artifact
+C) AWS Educate
+D) AWS Skill Builder
+Resposta: A — Activate concede créditos, treinamento e suporte técnico a startups.
+
+
+======================================================================
+
+
+Como usar este simulado
+
+
+1. Primeira passada: responda 65 questões por vez, cronometrando 90 minutos.
+2. Meta: acertar consistentemente 85%+ antes de agendar a prova real (a nota de corte é 70%).
+3. Erros: anote o *domínio* de cada erro, não só a questão. Se errar muito no Domínio 2, revise o Modelo de Responsabilidade Compartilhada e IAM — é o maior peso da prova.
+4. Palavras-chave que definem a resposta: "menor custo" → Spot/Glacier/rightsizing; "sem gerenciar servidores" → Lambda/Fargate; "auditoria de API" → CloudTrail; "conformidade/relatórios" → Artifact; "ameaças" → GuardDuty; "dados sensíveis" → Macie.
+5. Complemento oficial gratuito: AWS Skill Builder (curso Cloud Practitioner Essentials) e o Exam Guide CLF-C02.
